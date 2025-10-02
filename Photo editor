@@ -1,0 +1,7 @@
+photo-editor/
+  ├── index.html
+  ├── main.js
+  ├── preload.js
+  ├── package.json
+  ├── README.md
+  └── .github/workflows/build.yml
